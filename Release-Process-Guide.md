@@ -17,8 +17,10 @@ This page describes the process and steps that needs to be followed while releas
   `npm version patch -m "Release X.X.X"`
   
   For more options visit [npm version cli](https://docs.npmjs.com/cli/version)
+
+  **Warning:** After the above command is run, git will print the tag name in next line. Verify that the version you put in the message matches with the tag name printed there.
   
-  **Note:** If `npm version` command is run in a git repo, it will bump the version in `package.json` and also create a version commit and tag(default format is `vX.X.X`). So always specify the -m option with release message as mentioned above(Replace `X.X.X` with release version). The tag with name format `vX.X.X` which is fine.
+  **Note:** When `npm version` command is run in a git repo, it will bump the version in `package.json` and also create a version commit and tag(default format is `vX.X.X`). So always specify the -m option with release message as mentioned above(Replace `X.X.X` with release version). The tag with name format `vX.X.X` which is fine.
 
 - Push the changes
 
