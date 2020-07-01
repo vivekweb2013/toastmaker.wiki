@@ -12,11 +12,15 @@ This page describes the process and steps that needs to be followed while releas
   
   `git status`
 
+- Check what all files will be included in the published package with below command
+
+  `npm publish --dry-run`
+
 - Bump the package version with a commit message using
 
   `npm version patch -m "Release X.X.X"`
   
-  For more options visit [npm version cli](https://docs.npmjs.com/cli/version)
+  For more details check [npm version cli](https://docs.npmjs.com/cli/version)
 
   **Warning:** After the above command is run, git will print the tag name in next line. Verify that the version you put in the message matches with the tag name printed there.
   
