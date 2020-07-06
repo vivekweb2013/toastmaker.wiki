@@ -1,6 +1,7 @@
 This page describes the process and steps that needs to be followed while releasing this library.
 
 ### Below are the things to verify before creating a release.
+- Type definitions file `index.d.ts` should be up-to-date.
 - Readme should be up-to-date with newly added features, examples snippets, referenced links, ... etc.
 - All CI/CD pipelines should be green.
 - There should be no open [issues](https://github.com/vivekweb2013/toastmaker/issues) that are planned for this release version.
