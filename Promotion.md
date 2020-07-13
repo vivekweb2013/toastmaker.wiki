@@ -4,3 +4,4 @@ Listing the platforms where toastmaker is promoted
 * https://www.indiehackers.com/product/toastmaker
 * https://www.producthunt.com/posts/toastmaker
 * https://news.ycombinator.com/item?id=23808436
+* https://www.echojs.com/news/36901
